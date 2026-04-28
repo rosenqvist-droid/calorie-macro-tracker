@@ -1,0 +1,111 @@
+.settings-page {
+  padding: var(--spacing);
+  padding-top: 80px;
+}
+
+.settings-header {
+  margin-bottom: 24px;
+  margin-top: 16px;
+}
+
+.settings-header h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.settings-card {
+  background-color: var(--color-card);
+  border-radius: var(--border-radius);
+  padding: var(--spacing);
+  margin-bottom: 16px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--color-text-primary);
+}
+
+.toggle-group {
+  display: flex;
+  gap: 8px;
+}
+
+.toggle-btn {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.toggle-btn.active {
+  background-color: var(--color-blue);
+  color: white;
+  border-color: var(--color-blue);
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.input-group:last-child {
+  margin-bottom: 0;
+}
+
+.input-group label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.input-group input {
+  padding: 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-size: 16px;
+}
+
+.gender-toggle {
+  display: flex;
+  gap: 8px;
+}
+
+.goals-display {
+  background-color: var(--color-card);
+}
+
+.goal-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 14px;
+}
+
+.goal-row:last-child {
+  border-bottom: none;
+}
+
+.goal-row span {
+  color: var(--color-text-secondary);
+}
+
+.goal-row strong {
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
